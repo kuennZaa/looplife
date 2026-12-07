@@ -1,4 +1,4 @@
-﻿{
+{
   "expo": {
     "name": "LoopLife",
     "slug": "looplife",
@@ -14,7 +14,8 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.looplife.app"
+      "bundleIdentifier": "com.looplife.app",
+      "infoPlist": {}
     },
     "android": {
       "package": "com.looplife.app",
@@ -44,8 +45,9 @@
     ],
     "extra": {
       "eas": {
-        "projectId": "00000000-0000-0000-0000-000000000000"
+        "projectId": "e50f2986-c622-45c2-8088-46ee8690e4a3"
       }
-    }
+    },
+    "owner": "deanbuu"
   }
 }
