@@ -9,7 +9,7 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://YOUR-BACKEND.onrender.com"
+        "EXPO_PUBLIC_API_URL": "https://looplife-api.onrender.com"
       }
     },
     "production": {
@@ -17,8 +17,9 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://YOUR-BACKEND.onrender.com"
+        "EXPO_PUBLIC_API_URL": "https://looplife-api.onrender.com"
       }
     }
   }
 }
+

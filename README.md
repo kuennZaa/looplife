@@ -111,3 +111,4 @@ Semver. Current version: **1.0.0** (shown in Settings). Update `app.json` `versi
 
 ## License
 Private project deliverable.
+
