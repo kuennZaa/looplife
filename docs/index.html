@@ -1,0 +1,68 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LoopLife — Download</title>
+  <style>
+    :root { --bg:#F7F7F5; --surface:#FFFFFF; --text:#1A1A1A; --muted:#666; --border:#DCDCD8; --accent:#5E7A6A; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:28px; margin-bottom:16px; }
+    h1 { font-size: 40px; margin: 0 0 8px; letter-spacing: -0.5px; }
+    h2 { font-size: 20px; margin: 0 0 12px; }
+    p { margin: 0 0 12px; color: var(--muted); }
+    .btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; padding:14px 22px; border-radius:12px; font-weight:600; margin-right:10px; margin-top:8px; }
+    .btn.secondary { background:transparent; color:var(--text); border:1px solid var(--border); }
+    .muted { color:var(--muted); font-size:14px; }
+    ul { color:var(--muted); padding-left: 20px; }
+    code { background:#EFEFED; padding:2px 6px; border-radius:6px; font-size: 0.95em; }
+    .tag { display:inline-block; font-size:12px; color:var(--muted); border:1px solid var(--border); padding:4px 10px; border-radius:999px; margin-bottom:16px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="tag">Version 1.0.0</div>
+    <h1>LoopLife</h1>
+    <p>A clean personal tracker for money and workouts.</p>
+
+    <div class="card">
+      <h2>Android</h2>
+      <p>Download the APK and install it directly on your Android device.</p>
+      <!-- Replace the href with the actual GitHub Release asset URL after publishing -->
+      <a class="btn" href="https://github.com/YOUR_GITHUB_USERNAME/looplife/releases/latest/download/LoopLife.apk">Download LoopLife.apk</a>
+      <p class="muted" style="margin-top:16px;">Install steps:</p>
+      <ul>
+        <li>Download <code>LoopLife.apk</code> on your Android phone.</li>
+        <li>Open the file. If prompted, allow <strong>Install unknown apps</strong> for your browser or Files app.</li>
+        <li>Tap <strong>Install</strong>, then open LoopLife.</li>
+      </ul>
+      <p class="muted">You only need to allow unknown apps once. The app connects to the LoopLife server you configure during deployment.</p>
+    </div>
+
+    <div class="card">
+      <h2>iPhone (Web App)</h2>
+      <p>LoopLife runs as a web app on iPhone. No App Store install needed.</p>
+      <!-- Replace with your deployed web/PWA URL -->
+      <a class="btn secondary" href="https://YOUR_WEB_APP_URL">Open LoopLife Web</a>
+      <p class="muted" style="margin-top:16px;">Add to Home Screen:</p>
+      <ul>
+        <li>Open the link above in <strong>Safari</strong>.</li>
+        <li>Tap the <strong>Share</strong> button.</li>
+        <li>Tap <strong>Add to Home Screen</strong>, then <strong>Add</strong>.</li>
+      </ul>
+      <p class="muted">Your data is stored on the server. Use a strong device passcode.</p>
+    </div>
+
+    <div class="card">
+      <h2>Notes</h2>
+      <ul>
+        <li>LoopLife is free and does not include ads.</li>
+        <li>Your account data is private to you.</li>
+        <li>Password recovery: use your recovery key, or contact <a href="mailto:kitsakron00@gmail.com">kitsakron00@gmail.com</a>.</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
