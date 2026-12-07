@@ -1,53 +1,58 @@
-{
-  "expo": {
-    "name": "LoopLife",
-    "slug": "looplife",
-    "version": "1.0.0",
-    "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "scheme": "looplife",
-    "splash": {
-      "image": "./assets/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#F7F7F5"
-    },
-    "ios": {
-      "supportsTablet": true,
-      "bundleIdentifier": "com.looplife.app",
-      "infoPlist": {}
-    },
-    "android": {
-      "package": "com.looplife.app",
-      "versionCode": 1,
-      "adaptiveIcon": {
-        "backgroundColor": "#F7F7F5",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      },
-      "predictiveBackGestureEnabled": false
-    },
-    "web": {
-      "favicon": "./assets/favicon.png",
-      "bundler": "metro",
-      "output": "single",
-      "name": "LoopLife",
-      "shortName": "LoopLife",
-      "description": "A clean personal life tracker for money and workouts.",
-      "themeColor": "#5E7A6A",
-      "backgroundColor": "#F7F7F5",
-      "display": "standalone"
-    },
-    "plugins": [
-      "expo-localization",
-      "expo-secure-store"
-    ],
-    "extra": {
-      "eas": {
-        "projectId": "e50f2986-c622-45c2-8088-46ee8690e4a3"
-      }
-    },
-    "owner": "deanbuu"
-  }
+﻿{
+    "expo":  {
+                 "name":  "LoopLife",
+                 "slug":  "looplife",
+                 "version":  "1.0.0",
+                 "orientation":  "portrait",
+                 "icon":  "./assets/icon.png",
+                 "userInterfaceStyle":  "light",
+                 "scheme":  "looplife",
+                 "splash":  {
+                                "image":  "./assets/splash-icon.png",
+                                "resizeMode":  "contain",
+                                "backgroundColor":  "#F7F7F5"
+                            },
+                 "ios":  {
+                             "supportsTablet":  true,
+                             "bundleIdentifier":  "com.looplife.app",
+                             "infoPlist":  {
+
+                                           }
+                         },
+                 "android":  {
+                                 "package":  "com.looplife.app",
+                                 "versionCode":  1,
+                                 "adaptiveIcon":  {
+                                                      "backgroundColor":  "#F7F7F5",
+                                                      "foregroundImage":  "./assets/android-icon-foreground.png",
+                                                      "backgroundImage":  "./assets/android-icon-background.png",
+                                                      "monochromeImage":  "./assets/android-icon-monochrome.png"
+                                                  },
+                                 "predictiveBackGestureEnabled":  false
+                             },
+                 "web":  {
+                             "favicon":  "./assets/favicon.png",
+                             "bundler":  "metro",
+                             "output":  "single",
+                             "name":  "LoopLife",
+                             "shortName":  "LoopLife",
+                             "description":  "A clean personal life tracker for money and workouts.",
+                             "themeColor":  "#5E7A6A",
+                             "backgroundColor":  "#F7F7F5",
+                             "display":  "standalone"
+                         },
+                 "plugins":  [
+                                 "expo-localization",
+                                 "expo-secure-store"
+                             ],
+                 "extra":  {
+                               "eas":  {
+                                           "projectId":  "e50f2986-c622-45c2-8088-46ee8690e4a3"
+                                       }
+                           },
+                 "owner":  "deanbuu",
+                 "experiments":  {
+                                     "baseUrl":  "/looplife/app"
+                                 }
+             }
 }

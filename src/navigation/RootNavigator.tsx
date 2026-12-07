@@ -1,9 +1,10 @@
 ﻿import React from "react";
-import { NavigationContainer, DefaultTheme, DarkTheme } from "@react-navigation/native";
+import { NavigationContainer, DefaultTheme, DarkTheme, getPathFromState as defaultGetPathFromState, getStateFromPath as defaultGetStateFromPath } from "@react-navigation/native";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import { ActivityIndicator, View, Text, Platform } from "react-native";
 import { useTranslation } from "react-i18next";
+import * as Linking from "expo-linking";
 import { useTheme } from "../theme/ThemeContext";
 import { useAuth } from "../state/AuthContext";
 import { LoginScreen } from "../screens/LoginScreen";
@@ -23,7 +24,7 @@ const Stack = createNativeStackNavigator();
 const Tab = createBottomTabNavigator();
 
 function TabIcon({ label, focused, color }: { label: string; focused: boolean; color: string }) {
-  const glyph = label === "money" ? "฿" : label === "workout" ? "◔" : "⚙";
+  const glyph = label === "money" ? "฿" : label === "workout" ? "◷" : "⚙";
   return (
     <View style={{ alignItems: "center", justifyContent: "center", minWidth: 48 }}>
       <Text style={{ fontSize: 20, color, fontWeight: focused ? "700" : "400" }}>{glyph}</Text>
@@ -81,6 +82,44 @@ function AppStack() {
   );
 }
 
+const BASE_PATH = "/looplife/app";
+const linking: any = {
+  prefixes: [Linking.createURL("/"), "https://kuennzaa.github.io/looplife/app", "http://localhost:4173/looplife/app"],
+  config: {
+    screens: {
+      Login: "login",
+      Register: "register",
+      ForgotPassword: "forgot-password",
+      RecoveryKey: "recovery-key",
+      MainTabs: {
+        path: "",
+        screens: {
+          Money: "money",
+          Workout: "workout",
+          Settings: "settings",
+        },
+      },
+      AddTransaction: "add-transaction",
+      Categories: "categories",
+      ProgramEditor: "program-editor",
+      ChangePassword: "change-password",
+      DeleteAccount: "delete-account",
+    },
+  },
+  getStateFromPath(path: string, options: any) {
+    let p = path;
+    if (p.startsWith(BASE_PATH)) p = p.slice(BASE_PATH.length) || "/";
+    if (p === "") p = "/";
+    if (!p.startsWith("/")) p = "/" + p;
+    return defaultGetStateFromPath(p, options);
+  },
+  getPathFromState(state: any, options: any) {
+    const path = defaultGetPathFromState(state, options) ?? "/";
+    const normalized = path.startsWith("/") ? path : "/" + path;
+    return BASE_PATH + (normalized === "/" ? "" : normalized);
+  },
+};
+
 export function RootNavigator() {
   const { user, loading, pendingRegistration } = useAuth();
   const { colors, name, ready } = useTheme();
@@ -98,7 +137,7 @@ export function RootNavigator() {
   }
 
   return (
-    <NavigationContainer theme={navTheme}>
+    <NavigationContainer theme={navTheme} linking={linking}>
       {user && !pendingRegistration ? <AppStack /> : <AuthStack />}
     </NavigationContainer>
   );
